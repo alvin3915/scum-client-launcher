@@ -1,5 +1,5 @@
 {
-    "version": "1.0.2",
+    "version": "1.0.3",
     "files_to_download": {
         "Win64": {
             "cream_api.ini": "sha256:969ee48fa4b327944681324d9a4d9556116f91310fc1b517c1985e8d3ea08b40",
@@ -7,8 +7,8 @@
         },
         "Paks": {
             "pakchunk99_UrXLight_P.pak": "sha256:2f1dfe8a0f20e29cfacfb20937f5f95c21d324625fe820537c3abb58f94b778e",
-            "pakchunk99_UrXStacks_P.pak": "sha256:448902300a2c2aa4bb0379e423e7f92b1c99bfaac6cdee9b3fd5a97605699f23",
-            "pakchunk99_UrXVietnamese_P.pak": "sha256:fd793ec6df589d6c0c81716b4f0f7824d831b3674730a7b7cf52faf922c0b2b6"
+            "pakchunk99_UrXStacks_P.pak": "sha256:4a52f2772df83f7e9bf0b3d00322bd66e211fbec08a7bd1e03c7af7c72ffcace",
+            "pakchunk99_UrXVietnamese_P.pak": "sha256:4af21b691920064430799863fe387d800278d273903c4a188a499c16921e8803"
         }
     },
     "files_to_remove": []
