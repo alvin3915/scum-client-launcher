@@ -1,15 +1,16 @@
 {
-    "version": "1.0.6",
+    "version": "1.0.7",
     "files_to_download": {
         "Win64": {
             "cream_api.ini": "sha256:969ee48fa4b327944681324d9a4d9556116f91310fc1b517c1985e8d3ea08b40",
             "winhttp.dll": "sha256:dc5df489f5cff9c5a7541742dac5aaf02219b80decbc373f6d34d2dbcefbe69b"
         },
         "Paks": {
+            "pakchunk99-UrXEngine_P.pak": "sha256:392ad1a3395a6a74032a87e79d68498b44432c9098e67f2f4cc141501ca50469",
             "pakchunk99_UrXLight_P.pak": "sha256:2f1dfe8a0f20e29cfacfb20937f5f95c21d324625fe820537c3abb58f94b778e",
             "pakchunk99_UrXPrisonerQoL_P.pak": "sha256:bf090e32eb7521a1094ef99f3e3fe56ed5531f8fb2513dd77ce87a0d1e6a9475",
             "pakchunk99_UrXStacks_P.pak": "sha256:81a64d70f4ccd73664810fb74685f1260176220a6909167957130f7ec703f978",
-            "pakchunk99_UrXVietnamese_P.pak": "sha256:b5fbd7100ea9496d588c311abd0961a7f43158d78de0bfe611f797afc98c04e5"
+            "pakchunk99_UrXVietnamese_P.pak": "sha256:f6cff2f5ed1af582b75471da5517ddb2eed611ebfa40e769fb2eeb02c59a0f35"
         }
     },
     "files_to_remove": []
