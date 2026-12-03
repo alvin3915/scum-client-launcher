@@ -1,5 +1,5 @@
 {
-    "version": "1.0.15",
+    "version": "1.0.16",
     "files_to_download": {
         "Win64": {
             "cream_api.ini": "sha256:969ee48fa4b327944681324d9a4d9556116f91310fc1b517c1985e8d3ea08b40",
@@ -10,7 +10,7 @@
             "pakchunk99_Client-Craftables_P.sig": "sha256:1851121f11a852f105529ae5e0e6a0afa2b3b4adbbd51c39d7615b58f02a2988",
             "pakchunk99_Client-Light_P.pak": "sha256:2f1dfe8a0f20e29cfacfb20937f5f95c21d324625fe820537c3abb58f94b778e",
             "pakchunk99_Client-PrisonerQoL_P.pak": "sha256:bf090e32eb7521a1094ef99f3e3fe56ed5531f8fb2513dd77ce87a0d1e6a9475",
-            "pakchunk99_Client-Stacks_P.pak": "sha256:9d3f77679e9fcf65702f40168f1da8d3cedc63195e0b576e288709be59f37fa2",
+            "pakchunk99_Client-Stacks_P.pak": "sha256:faa4701bfc8266078b4e2013d43b4dc6c6bed6e46abb4c30ad33383450667d99",
             "pakchunk99_Client-Vietnamese_P.pak": "sha256:fa5fd11a5d033101e154f68b04f13eda4740c509bbd7092541b38017d7e39067",
             "pakchunk99_Client-Weapons_P.pak": "sha256:4910a084b45d420283ba4fda5d6ae4aa87a04ca48c13af740529d88bee5cba3f",
             "pakchunk99_Client-Weapons_P.sig": "sha256:1851121f11a852f105529ae5e0e6a0afa2b3b4adbbd51c39d7615b58f02a2988"
