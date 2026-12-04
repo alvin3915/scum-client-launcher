@@ -1,19 +1,19 @@
 {
-    "version": "1.0.18",
+    "version": "1.0.19",
     "files_to_download": {
         "Win64": {
             "cream_api.ini": "sha256:969ee48fa4b327944681324d9a4d9556116f91310fc1b517c1985e8d3ea08b40",
             "winhttp.dll": "sha256:dc5df489f5cff9c5a7541742dac5aaf02219b80decbc373f6d34d2dbcefbe69b"
         },
         "Paks": {
-            "pakchunk99_Client-Craftables_P.pak": "sha256:0c68631ff45b9d6cb54b93f52666e455c5ffa5dd496e930b47edd5f28aa67fb8",
-            "pakchunk99_Client-Craftables_P.sig": "sha256:1851121f11a852f105529ae5e0e6a0afa2b3b4adbbd51c39d7615b58f02a2988",
-            "pakchunk99_Client-Light_P.pak": "sha256:2f1dfe8a0f20e29cfacfb20937f5f95c21d324625fe820537c3abb58f94b778e",
-            "pakchunk99_Client-PrisonerQoL_P.pak": "sha256:bf090e32eb7521a1094ef99f3e3fe56ed5531f8fb2513dd77ce87a0d1e6a9475",
-            "pakchunk99_Client-Stacks_P.pak": "sha256:faa4701bfc8266078b4e2013d43b4dc6c6bed6e46abb4c30ad33383450667d99",
-            "pakchunk99_Client-Vietnamese_P.pak": "sha256:e81881aa0089c110f3b01a0df2250566139fd51d60edcdd3bcdfd993fd577236",
+            "pakchunk99_Client-Craftables_P.pak": "sha256:4f3b1b499fdc510ea4c41f30dd060b319862062fcabb7d8a17424e860aab3cfc",
+            "pakchunk99_Client-Craftables_P.sig": "sha256:7f9897f5e48e6b4f355079bbd378c8d5ba0ef66aba6c5473d185f442d8661a85",
+            "pakchunk99_Client-Light_P.pak": "sha256:b137a0053f6edf4ffd9f7f53f8f8c8250a264cca5a1c482511924fc7daf9e9e0",
+            "pakchunk99_Client-PrisonerQoL_P.pak": "sha256:4a64f164ca0272aa1ee6f3155bd61ed0a14637d8372dd78fddb8729048cef8db",
+            "pakchunk99_Client-Stacks_P.pak": "sha256:af37c1ea6b8c29528e93af13f5f59b3182cb7f1818e0cdaca9bd0669b43ee8fb",
+            "pakchunk99_Client-Vietnamese_P.pak": "sha256:0a3b9aad402c817f529d2a1058f991f692b553064f3c8c295732b18ae40ad445",
             "pakchunk99_Client-Weapons_P.pak": "sha256:54227bbb2fc09270567a4d7f517bc64910158d31c0b382ddb523fad773325d61",
-            "pakchunk99_Client-Weapons_P.sig": "sha256:1851121f11a852f105529ae5e0e6a0afa2b3b4adbbd51c39d7615b58f02a2988"
+            "pakchunk99_Client-Weapons_P.sig": "sha256:7f9897f5e48e6b4f355079bbd378c8d5ba0ef66aba6c5473d185f442d8661a85"
         }
     },
     "files_to_remove": [
