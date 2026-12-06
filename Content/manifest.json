@@ -1,5 +1,5 @@
 {
-    "version": "1.0.22",
+    "version": "1.0.23",
     "files_to_download": {
         "Win64": {
             "cream_api.ini": "sha256:969ee48fa4b327944681324d9a4d9556116f91310fc1b517c1985e8d3ea08b40",
@@ -14,6 +14,9 @@
             "pakchunk99_Client-Vietnamese_P.pak": "sha256:58c3e3f7944d91f64871f7fff4935a488256e272754cc21ddc64ca1d40a4103f",
             "pakchunk99_Client-Weapons_P.pak": "sha256:54227bbb2fc09270567a4d7f517bc64910158d31c0b382ddb523fad773325d61",
             "pakchunk99_Client-Weapons_P.sig": "sha256:7f9897f5e48e6b4f355079bbd378c8d5ba0ef66aba6c5473d185f442d8661a85"
+        },
+        "Mods": {
+            "TacticalAIOverhaul.zip": "sha256:924d8f1879fd6f3c015fbbe80f56c8758772ba1c7a4e44840a2cb3773e10d3b3"
         }
     },
     "files_to_remove": [
