@@ -1,19 +1,19 @@
 {
-    "version": "1.0.32",
+    "version": "1.0.33",
     "files_to_download": {
         "Win64": {
             "cream_api.ini": "sha256:969ee48fa4b327944681324d9a4d9556116f91310fc1b517c1985e8d3ea08b40",
             "winhttp.dll": "sha256:dc5df489f5cff9c5a7541742dac5aaf02219b80decbc373f6d34d2dbcefbe69b"
         },
         "Paks": {
-            "pakchunk99_Client-Craftables_P.pak": "sha256:42eac1bcb1b51bd416e5ecde09cc1a6fe46f4796ea921b31478789c89cbc2f28",
-            "pakchunk99_Client-Craftables_P.sig": "sha256:7f9897f5e48e6b4f355079bbd378c8d5ba0ef66aba6c5473d185f442d8661a85",
-            "pakchunk99_Client-Light_P.pak": "sha256:b137a0053f6edf4ffd9f7f53f8f8c8250a264cca5a1c482511924fc7daf9e9e0",
-            "pakchunk99_Client-PrisonerQoL_P.pak": "sha256:776798df083db580374404ded3816841d3b95e5b428703a5d3268b70a23d5718",
-            "pakchunk99_Client-Stacks_P.pak": "sha256:c4028e49b9890555f4f2ca9990541397019b5324fe0831f5d1bfac552a8b5019",
-            "pakchunk99_Client-Vietnamese_P.pak": "sha256:30ce232891e4c838cded78ddae1081ea70ccc861f00351059b97d28491f55e98",
-            "pakchunk99_Client-Weapons_P.pak": "sha256:cfeb274689f051e95caa6c857ff8412060b629bdaba9b6b5c203be4671fd1553",
-            "pakchunk99_Client-Weapons_P.sig": "sha256:7f9897f5e48e6b4f355079bbd378c8d5ba0ef66aba6c5473d185f442d8661a85"
+            "pakchunk99_Client-AssetRegistry_P.pak": "sha256:4101e7667218e26059e9b07e5c7c3dc2b2475d63f4cb7eb34e2b20b5d738037c",
+            "pakchunk99_Client-Craftables_P.pak": "sha256:303e602882a0a376f7deb3f05acfb061aef9afeccb63df069c90f41896bb431c",
+            "pakchunk99_Client-Light_P.pak": "sha256:9f98ee71e9b35cd3041c623994c3d2f6e799535904c366df03b4d639bd75ab32",
+            "pakchunk99_Client-PrisonerQoL_P.pak": "sha256:677442d74c8f1834136c6bc1ec429ad55a7fac61c19296fe7ebf3c1d5e2b1fcb",
+            "pakchunk99_Client-Stacks_P.pak": "sha256:6b4ff59ca5a8e9c577e206f8506a78c697f6f22f13817146d77b555228e3d512",
+            "pakchunk99_Client-Vehicles_P.pak": "sha256:c14b9c03076b2127c056addf0623b487aff2d69d1e4e14873546aa3576f8660d",
+            "pakchunk99_Client-Vietnamese_P.pak": "sha256:18653873bd0f7f0d9c24190a7589f47b5a0265271cf81001728295d23a0dd5a8",
+            "pakchunk99_Client-Weapons_P.pak": "sha256:f8bff26b0e4036fef298029186b231068e1f80c02d20619512116e67357721ee"
         }
     },
     "files_to_remove": [
@@ -30,6 +30,8 @@
         "pakchunk99_UrXPrisonerQoL_P.pak",
         "pakchunk99_UrXStacks_P.pak",
         "pakchunk99_UrXVietnamese_P.pak",
-        "TacticalAIOverhaul.zip"
+        "TacticalAIOverhaul.zip",
+        "pakchunk99_Client-Craftables_P.sig",
+        "pakchunk99_Client-Weapons_P.sig"
     ]
 }
