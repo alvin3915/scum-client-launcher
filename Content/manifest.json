@@ -1,5 +1,5 @@
 {
-    "version": "1.0.34",
+    "version": "1.0.35",
     "files_to_download": {
         "Win64": {
             "cream_api.ini": "sha256:969ee48fa4b327944681324d9a4d9556116f91310fc1b517c1985e8d3ea08b40",
@@ -7,13 +7,13 @@
         },
         "Paks": {
             "pakchunk99_Client-AssetRegistry_P.pak": "sha256:4101e7667218e26059e9b07e5c7c3dc2b2475d63f4cb7eb34e2b20b5d738037c",
-            "pakchunk99_Client-Craftables_P.pak": "sha256:154dbf75c05e1f026d0d8a6216ff2d56c0c11f10b303cfbee5e676f5ec28f731",
-            "pakchunk99_Client-Light_P.pak": "sha256:4a3950b35649f2cda9eb10ef54db95231c88c2c2e8ac14c86a5b4d1edbbe725e",
-            "pakchunk99_Client-PrisonerQoL_P.pak": "sha256:955fcdc6421a0b9f5da8b52469525ae3effec02eea253e1ae76059fb74951fc0",
-            "pakchunk99_Client-Stacks_P.pak": "sha256:6b2e4d43b8a875064c2273628b198907ab086322363a6fb5b6360c4c5651f095",
-            "pakchunk99_Client-Vehicles_P.pak": "sha256:bbc94b021bc176bfc69197bc78156a90da8f1f8ae772b140e2a7363cf18e2996",
-            "pakchunk99_Client-Vietnamese_P.pak": "sha256:18653873bd0f7f0d9c24190a7589f47b5a0265271cf81001728295d23a0dd5a8",
-            "pakchunk99_Client-Weapons_P.pak": "sha256:b931d8481c947ab57bb13396c0f094f7d09073836a38d67843e4140002009fcf"
+            "pakchunk99_Client-Craftables_P.pak": "sha256:ea96795cad363c7295e245d2c30aee7330bcd42a55f977f96f6edf2668085730",
+            "pakchunk99_Client-Light_P.pak": "sha256:99e7f8c85a5e66cef6307d838c272c65e7d58d98520b695c68343dfae37b2f85",
+            "pakchunk99_Client-PrisonerQoL_P.pak": "sha256:fe6d855659ae39b18b4585cba8acf8bd5e1ba7771b81b67204661b84c2c25134",
+            "pakchunk99_Client-Stacks_P.pak": "sha256:ce8d3eb9922ea2feece60e51147766bef0158ca88b3d3ada6c75985b30095518",
+            "pakchunk99_Client-Vehicles_P.pak": "sha256:d81a1e166a94875c7db27c5c60d5803e4422c21739686c0d3e6e81e6c0c9cafb",
+            "pakchunk99_Client-Vietnamese_P.pak": "sha256:b7e5220249fe857f9840a4d286ac5784a53d3f1d48a7718fa063f01543632fb9",
+            "pakchunk99_Client-Weapons_P.pak": "sha256:19ca1e5e1dac847066e177755c1525124b142ef60c032b32550c11e194ab0e94"
         }
     },
     "files_to_remove": [
