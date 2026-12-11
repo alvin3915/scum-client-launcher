@@ -1,5 +1,5 @@
 {
-    "version": "1.0.38",
+    "version": "1.0.39",
     "files_to_download": {
         "Win64": {
             "cream_api.ini": "sha256:969ee48fa4b327944681324d9a4d9556116f91310fc1b517c1985e8d3ea08b40",
@@ -8,11 +8,11 @@
         "Paks": {
             "pakchunk99_Client-AssetRegistry_P.pak": "sha256:87f078fcf931d9be981b2685250dae9bebc5a55ccbe98e5f84a96af9a824a059",
             "pakchunk99_Client-Craftables_P.pak": "sha256:8eafaa14ed51e323449234383dff90c15035914645b93bb9cc8539a652adb346",
-            "pakchunk99_Client-Light_P.pak": "sha256:85caf15b67e58e0563c83bec72a3fbfd5fc125ccce5d24ed3be91b8094c7af1c",
-            "pakchunk99_Client-PrisonerQoL_P.pak": "sha256:b3ce7f2011349083aac1f81689df7d709f693c1146e3fb3316b9276a68e04f43",
-            "pakchunk99_Client-Stacks_P.pak": "sha256:aebf203fe448c012ba3565126db3fdd4157e382e3352a48135f76e0bb9ffc4cd",
-            "pakchunk99_Client-Vehicles_P.pak": "sha256:3e7f67cf5c7093de26390acb8592bce41ca3a94da138b6a4ac7907b712bcc873",
-            "pakchunk99_Client-Vietnamese_P.pak": "sha256:1eea65e4ddab062f99e58a294688f191ffe62d9d624aa523df21f29a2c6e5cba",
+            "pakchunk99_Client-Light_P.pak": "sha256:32e2cf02bf91e21afa64d379281f05e10a5f99d7976a742b803e51c5a1c09a4b",
+            "pakchunk99_Client-PrisonerQoL_P.pak": "sha256:ea32b54ea38b5ac38f7efadc9a344dcda5351bcb78ccadcd5d003baaa2a0385b",
+            "pakchunk99_Client-Stacks_P.pak": "sha256:d96fe4f21b9deef2b597cd2678cb98febea9ef998d73394c4b7c488bf672b378",
+            "pakchunk99_Client-Vehicles_P.pak": "sha256:be85032a149a3db2bf5a30bc5c6fec330b5a5139fef1c47eda09bc242de5ce01",
+            "pakchunk99_Client-Vietnamese_P.pak": "sha256:0b23c24a6e99ebc56d625e1642b29155cccd0daebac42c280f097a638aa34bbf",
             "pakchunk99_Client-Weapons_P.pak": "sha256:7ddb8492098b1a06045e3c79e2923ed77fd93d473197cc722e72f79d0cb376b0"
         }
     },
