@@ -1,19 +1,19 @@
 {
-    "version": "1.0.36",
+    "version": "1.0.37",
     "files_to_download": {
         "Win64": {
             "cream_api.ini": "sha256:969ee48fa4b327944681324d9a4d9556116f91310fc1b517c1985e8d3ea08b40",
             "winhttp.dll": "sha256:dc5df489f5cff9c5a7541742dac5aaf02219b80decbc373f6d34d2dbcefbe69b"
         },
         "Paks": {
-            "pakchunk99_Client-AssetRegistry_P.pak": "sha256:4101e7667218e26059e9b07e5c7c3dc2b2475d63f4cb7eb34e2b20b5d738037c",
-            "pakchunk99_Client-Craftables_P.pak": "sha256:ea96795cad363c7295e245d2c30aee7330bcd42a55f977f96f6edf2668085730",
-            "pakchunk99_Client-Light_P.pak": "sha256:99e7f8c85a5e66cef6307d838c272c65e7d58d98520b695c68343dfae37b2f85",
-            "pakchunk99_Client-PrisonerQoL_P.pak": "sha256:fe6d855659ae39b18b4585cba8acf8bd5e1ba7771b81b67204661b84c2c25134",
-            "pakchunk99_Client-Stacks_P.pak": "sha256:ce8d3eb9922ea2feece60e51147766bef0158ca88b3d3ada6c75985b30095518",
-            "pakchunk99_Client-Vehicles_P.pak": "sha256:11107f06b188739e963f0e34ae698ab4af4df13016abf9de9280f6ed48bffbee",
-            "pakchunk99_Client-Vietnamese_P.pak": "sha256:10356df6b5603c3bfd78a191ee6b407a572ff1630b27da149b59498e79b1b9f6",
-            "pakchunk99_Client-Weapons_P.pak": "sha256:19ca1e5e1dac847066e177755c1525124b142ef60c032b32550c11e194ab0e94"
+            "pakchunk99_Client-AssetRegistry_P.pak": "sha256:87f078fcf931d9be981b2685250dae9bebc5a55ccbe98e5f84a96af9a824a059",
+            "pakchunk99_Client-Craftables_P.pak": "sha256:8eafaa14ed51e323449234383dff90c15035914645b93bb9cc8539a652adb346",
+            "pakchunk99_Client-Light_P.pak": "sha256:eca2aeeed8a587ac4a6205b5b029a188c4a41c309eb5330b979af5bc7e37760e",
+            "pakchunk99_Client-PrisonerQoL_P.pak": "sha256:3f1bb7c0b40eb7bd340c2a3d8ad30a4fd86103f2bec8eda4a35d9fa40cd7b6f6",
+            "pakchunk99_Client-Stacks_P.pak": "sha256:80dffd2069d2f4a5f146163b77b432c7a9375f53f1e59a5eed623fedd083d2c0",
+            "pakchunk99_Client-Vehicles_P.pak": "sha256:57bf1768aefc3749d3abcc83074de53830b4ce517a9b39e2e9ddbfb3946fcf79",
+            "pakchunk99_Client-Vietnamese_P.pak": "sha256:60775ab9b64bc41c4397719cc3ef7d1d34678369a1d09aa55367ce711bfd4d5c",
+            "pakchunk99_Client-Weapons_P.pak": "sha256:7ddb8492098b1a06045e3c79e2923ed77fd93d473197cc722e72f79d0cb376b0"
         }
     },
     "files_to_remove": [
