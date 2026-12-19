@@ -1,13 +1,13 @@
 {
-    "version": "1.0.55",
+    "version": "1.0.56",
     "files_to_download": {
         "Win64": {
             "cream_api.ini": "sha256:969ee48fa4b327944681324d9a4d9556116f91310fc1b517c1985e8d3ea08b40",
             "winhttp.dll": "sha256:dc5df489f5cff9c5a7541742dac5aaf02219b80decbc373f6d34d2dbcefbe69b"
         },
         "Paks": {
-            "pakchunk99_Client-AssetRegistry_P.pak": "sha256:87f078fcf931d9be981b2685250dae9bebc5a55ccbe98e5f84a96af9a824a059",
-            "pakchunk99_Client-Craftables_P.pak": "sha256:8eafaa14ed51e323449234383dff90c15035914645b93bb9cc8539a652adb346",
+            "pakchunk99_Client-AssetRegistry_P.pak": "sha256:a1a47c83cbc43dffa659e0bde74ebec748baa13b6638a52f00811a4c3874d93e",
+            "pakchunk99_Client-Craftables_P.pak": "sha256:184cb67b663d2cc7e43a2c63d151534cda3d2c9857ae413c5591a658ca573689",
             "pakchunk99_Client-Light_P.pak": "sha256:57d4b20f99982bfec9bba3542f3a3f72fa18e8ee96684f9632137375b6af78f4",
             "pakchunk99_Client-PrisonerQoL_P.pak": "sha256:a9a7cefb43a490185767f9e43b5f1e4d3def5e888da71d140f76f2e9e7c4a433",
             "pakchunk99_Client-SkipIntro_P.pak": "sha256:a902a618c6718f11326531ac430684a215206f48d2baac9b18fa6cafa8246e1e",
