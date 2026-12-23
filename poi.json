@@ -1,6 +1,15 @@
 {
  "schema": 1,
- "rev": 2,
+ "rev": 5,
+ "types": {
+  "mailbox": {
+   "color": "#887636",
+   "en": "Mailbox",
+   "group": "Services",
+   "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSJjdXJyZW50Q29sb3IiPjxwYXRoIGQ9Ik0yMjQsNDhIMzJhOCw4LDAsMCwwLTgsOFYxOTJhMTYsMTYsMCwwLDAsMTYsMTZIMjE2YTE2LDE2LDAsMCwwLDE2LTE2VjU2QTgsOCwwLDAsMCwyMjQsNDhaTTk4LjcxLDEyOCw0MCwxODEuODFWNzQuMTlabTExLjg0LDEwLjg1LDEyLDExLjA1YTgsOCwwLDAsMCwxMC44MiwwbDEyLTExLjA1LDU4LDUzLjE1SDUyLjU3Wk0xNTcuMjksMTI4LDIxNiw3NC4xOFYxODEuODJaIi8+PC9zdmc+",
+   "vi": "Hòm thư"
+  }
+ },
  "pois": [
   {
    "type": "abandoned",
@@ -138,6 +147,258 @@
    "type": "secret",
    "x": 30755.0,
    "y": -806291.0,
+   "name": ""
+  },
+  {
+   "type": "mailbox",
+   "x": 268019.0,
+   "y": 508624.0,
+   "name": ""
+  },
+  {
+   "type": "mailbox",
+   "x": 365449.0,
+   "y": 321344.0,
+   "name": ""
+  },
+  {
+   "type": "mailbox",
+   "x": 314699.0,
+   "y": 363025.0,
+   "name": ""
+  },
+  {
+   "type": "mailbox",
+   "x": -323438.0,
+   "y": 568023.0,
+   "name": ""
+  },
+  {
+   "type": "mailbox",
+   "x": -539076.0,
+   "y": 471881.0,
+   "name": ""
+  },
+  {
+   "type": "mailbox",
+   "x": 471156.0,
+   "y": 124526.0,
+   "name": ""
+  },
+  {
+   "type": "mailbox",
+   "x": 160566.0,
+   "y": 37586.0,
+   "name": ""
+  },
+  {
+   "type": "mailbox",
+   "x": -485841.0,
+   "y": 192571.0,
+   "name": ""
+  },
+  {
+   "type": "mailbox",
+   "x": -835562.0,
+   "y": 123771.0,
+   "name": ""
+  },
+  {
+   "type": "mailbox",
+   "x": -883976.0,
+   "y": 135359.0,
+   "name": ""
+  },
+  {
+   "type": "mailbox",
+   "x": -53356.0,
+   "y": -85550.0,
+   "name": ""
+  },
+  {
+   "type": "mailbox",
+   "x": -466536.0,
+   "y": -109399.0,
+   "name": ""
+  },
+  {
+   "type": "mailbox",
+   "x": 335913.0,
+   "y": -366274.0,
+   "name": ""
+  },
+  {
+   "type": "mailbox",
+   "x": -38385.0,
+   "y": -490526.0,
+   "name": ""
+  },
+  {
+   "type": "mailbox",
+   "x": 451037.0,
+   "y": -812707.0,
+   "name": ""
+  },
+  {
+   "type": "mailbox",
+   "x": -166605.0,
+   "y": -681819.0,
+   "name": ""
+  },
+  {
+   "type": "mailbox",
+   "x": -873098.0,
+   "y": -842483.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": 591493.0,
+   "y": 334937.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": 284106.0,
+   "y": 333747.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": 116414.0,
+   "y": 471224.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": 192052.0,
+   "y": 148580.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": -406894.0,
+   "y": 559741.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": -506601.0,
+   "y": 307197.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": -741481.0,
+   "y": 118435.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": -804834.0,
+   "y": 111791.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": 503074.0,
+   "y": -169208.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": 250111.0,
+   "y": -255540.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": -111937.0,
+   "y": -67795.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": -410884.0,
+   "y": -107297.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": -740268.0,
+   "y": -270102.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": 516373.0,
+   "y": -504498.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": 349035.0,
+   "y": -521174.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": 20708.0,
+   "y": -481128.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": -48667.0,
+   "y": -484714.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": -339961.0,
+   "y": -351095.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": 152510.0,
+   "y": -755447.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": 101506.0,
+   "y": -757918.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": -146006.0,
+   "y": -685357.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": -276985.0,
+   "y": -675970.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": -641932.0,
+   "y": -675880.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": -759842.0,
+   "y": -682711.0,
+   "name": ""
+  },
+  {
+   "type": "gas",
+   "x": -898508.0,
+   "y": -849801.0,
    "name": ""
   }
  ]
