@@ -1,5 +1,5 @@
 {
-    "version": "1.0.65",
+    "version": "1.0.66",
     "files_to_download": {
         "Win64": {
             "cream_api.ini": "sha256:969ee48fa4b327944681324d9a4d9556116f91310fc1b517c1985e8d3ea08b40",
@@ -8,7 +8,7 @@
         "Paks": {
             "pakchunk99_Client-AssetRegistry_P.pak": "sha256:1f7f5af6adb89c05c1712f74331b76e1ac382a3dd2c33073f7cffd69edd35e79",
             "pakchunk99_Client-Craftables_P.pak": "sha256:184cb67b663d2cc7e43a2c63d151534cda3d2c9857ae413c5591a658ca573689",
-            "pakchunk99_Client-IslandPhotoreal_P.pak": "sha256:092ef554670a8cff291eb7f1f9a7ea72c1878d8a9f658a32c7923795ed2448eb",
+            "pakchunk99_Client-IslandPhotoreal_P.pak": "sha256:735e33dd7bbbc071b7d9de17322b079acadde3a06644bee149eb94a2d7e1d9e3",
             "pakchunk99_Client-Light_P.pak": "sha256:57d4b20f99982bfec9bba3542f3a3f72fa18e8ee96684f9632137375b6af78f4",
             "pakchunk99_Client-QoLOverhaul_P.pak": "sha256:4b06ad883436caeade8e7d572b2c261b27c9f856bb2ab45b66e3aa71db6afb34",
             "pakchunk99_Client-Stacks_P.pak": "sha256:9923563210c9c45cb46565cc00bc759408ea4dc2de710056286d0bc1c5303cb5",
