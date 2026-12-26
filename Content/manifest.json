@@ -1,5 +1,5 @@
 {
-    "version": "1.0.70",
+    "version": "1.0.71",
     "files_to_download": {
         "Win64": {
             "cream_api.ini": "sha256:969ee48fa4b327944681324d9a4d9556116f91310fc1b517c1985e8d3ea08b40",
@@ -7,11 +7,11 @@
         },
         "Paks": {
             "pakchunk99_Client-AssetRegistry_P.pak": "sha256:2ca2025519804f90e2ba967a3c5831f512b96d6858bf28802d5bcdcfea249b02",
-            "pakchunk99_Client-CraftingRecipes_P.pak": "sha256:19a49b75ad785c0d5dc4b097fa4515e38af43f9b6ace9df452329a2d69db716e",
+            "pakchunk99_Client-CraftingRecipes_P.pak": "sha256:34d02964e9b372d04a66ebad146deb546387839bfc6189a9d3f9cf2fe60f6266",
             "pakchunk99_Client-IslandPhotoreal_P.pak": "sha256:5d0c011eea2d1e3aacc971de49927ed60a846e7061c14145f26a26c6b1d77fd0",
             "pakchunk99_Client-Light_P.pak": "sha256:3923fa3ca2aef83d9b9e1b1918b895ef913fab4cf0748b22ec523d673a0a4d07",
             "pakchunk99_Client-QoLOverhaul_P.pak": "sha256:341e500d7cd0c02a06a2d3c495e69ac62e948260b7c54e720bfb35f67e1aa48b",
-            "pakchunk99_Client-Stacks_P.pak": "sha256:64f2e4ac2c33daf428b8bf9aee410f44296b65a7d5860bdae4ecf4b530495d5e",
+            "pakchunk99_Client-Stacks_P.pak": "sha256:d6d98b4cd7b5b972ca644da684412d04b3a89b09d191cd7d1576039366a4490d",
             "pakchunk99_Client-Vehicles_P.pak": "sha256:f6974eb71a292e20e24cf9e2c47f76a7a1ca7b2c7f353e855c051caf046b27ce",
             "pakchunk99_Client-Vietnamese_P.pak": "sha256:7f9aef4f1ece2e187f00d48e580fd32b30fd69746e9b6843611e1118a3c2797c"
         },
