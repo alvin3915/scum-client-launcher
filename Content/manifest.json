@@ -1,13 +1,13 @@
 {
-    "version": "1.0.77",
+    "version": "1.0.78",
     "files_to_download": {
         "Win64": {
             "cream_api.ini": "sha256:969ee48fa4b327944681324d9a4d9556116f91310fc1b517c1985e8d3ea08b40",
             "winhttp.dll": "sha256:dc5df489f5cff9c5a7541742dac5aaf02219b80decbc373f6d34d2dbcefbe69b"
         },
         "Paks": {
-            "pakchunk99_Client-AssetRegistry_P.pak": "sha256:575332054fd4be478fd5286ad2d0a89b9337dcb3f6cd9b0b8cfa7555f772cc91",
-            "pakchunk99_Client-CraftingRecipes_P.pak": "sha256:3c2b9af092813a37221d014aeff5979a95641e6d9cc5836e40334d6dfd562df7",
+            "pakchunk99_Client-AssetRegistry_P.pak": "sha256:e8b7a1785dac39cb30e23e47b71c9ddd7b2eeade70d7537f408c9b113716cfff",
+            "pakchunk99_Client-CraftingRecipes_P.pak": "sha256:5538f9b5f11de7083c64a35fdc3fb7b4715514a219574a3bc693e28e2500b7b5",
             "pakchunk99_Client-IslandPhotoreal_P.pak": "sha256:5d0c011eea2d1e3aacc971de49927ed60a846e7061c14145f26a26c6b1d77fd0",
             "pakchunk99_Client-Light_P.pak": "sha256:3923fa3ca2aef83d9b9e1b1918b895ef913fab4cf0748b22ec523d673a0a4d07",
             "pakchunk99_Client-QoLOverhaul_P.pak": "sha256:d9daa22ec8697e7337d7e38972fa0ac567db5f7542c5e6e2c006120b0c29bcdd",
